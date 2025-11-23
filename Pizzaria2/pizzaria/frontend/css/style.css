@@ -1,0 +1,2866 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////// cabeçalho ////////////////////////////////////////////////////////////////////////////////////*/
+
+header {
+    position: fixed;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    padding: 1.2500rem 0 0;
+    color: white;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+}
+
+.header-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2500rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo img {
+    width: 2.5rem;
+    margin-right: 0.5rem;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover img {
+    transform: scale(1.1);
+}
+
+.logo-text {
+    font-size: 1.0000rem;
+    color: #fff; /* ou a cor desejada */
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin: auto 0.6250rem;
+}
+
+nav ul li a {
+    color: white;
+    font-size: 1.0000rem;
+    text-decoration: none;
+    padding: 0.6250rem;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.1); /* Destaque ao passar o mouse */
+    
+}
+
+/* ///////////////////////////////////////////////////////////////////// barra superioro quase tranparente ////////////////////////////////////////////////////////////////////////////*/
+
+.top-bar {
+    background-color: rgba(0, 0, 0, 0.4); /* Fundo preto translúcido */
+    color: white;
+    text-align: center;
+    padding: 0.6250rem;
+    font-size: 0.8750rem;
+}
+
+.top-bar p {
+    margin: 0;
+    display: inline-block;
+    padding: 0 0.9375rem;
+}
+
+.top-bar a {
+    color: #ffcc00; /* Cor dourada para links */
+    text-decoration: none;
+}
+
+/* /////////////////////////////////////////////////////////////////////////////////////// Footer  ////////////////////////////////////////////////////////////////////////////*/
+
+.footer {
+    padding: 2rem 1rem;
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.footer-info h3 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.5rem;
+}
+
+.footer-info p {
+    margin: 0.2rem 0;
+    font-size: 1rem;
+}
+
+.footer-social {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.social-icon {
+    font-size: 1.5rem;
+    color: #eee;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.social-icon:hover {
+    color: #1E90FF; /* azul vivo no hover */
+}
+
+.footer-copy {
+    text-align: center;
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: #bbb;
+}
+
+/* /////////////////////////////////////////////////////////////////////////// Acessibilidade & DarnkMode ////////////////////////////////////////////////////////////////////////////*/
+
+#accessibility-controls {
+    position: fixed;
+    bottom: 1.25rem;   /* 20px */
+    left: 1.25rem;     /* 20px */
+    display: flex;
+    gap: 0.625rem;     /* 10px */
+    z-index: 1000;
+    background: #000000aa;
+    padding: 0.5rem 0.75rem;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+    transition: background-color 0.3s ease;
+    border-radius: 10px;
+}
+  
+#accessibility-controls button {
+    background-color: #444;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 0.75rem;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+  
+#accessibility-controls button:hover {
+    background-color: #ffcc00;
+    color: #000;
+    transform: scale(1.05);
+}
+
+#darkModeToggle {
+    position: fixed;
+    bottom: 1.2500rem;
+    right: 1.2500rem;
+    background: #000000aa;
+    border: none;
+    border-radius: 30px;
+    padding: 0.6250rem;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: white;
+    z-index: 1000;
+    transition: background 0.3s;
+}
+
+/* //////////////////////////////////////////////////////////////////////////////////////// home ////////////////////////////////////////////////////////////////////////////////////////*/
+
+.menu-section-home {
+    height: 62.5000rem;
+    text-align: center;
+    padding: 10.6250rem 0 ;
+    background-image: url('/pizzaria/frontend/img/img-home.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.main-content-home {
+    margin-top: 11.2500rem;
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    padding: 1.2500rem;
+}
+
+.pizza-image-home img {
+    max-width: 50%;
+}
+
+.text-content-home {
+    background-color: rgba(0, 0, 0, 0.3); /* Fundo preto translúcido */
+    
+    max-width: 50%;
+    padding: 1.2500rem;
+}
+
+.text-content-home h1 {
+    color: white;
+    font-size: 2.2500rem;
+    margin-bottom: 1.2500rem;
+}
+
+.text-content-home p {
+    color: white;
+    font-size: 1.2500rem;
+    line-height: 1.6;
+}
+
+.order-button-home {
+    background-color: #ffcc00;
+    margin-bottom: 0.6250rem;
+    border: none;
+    padding: 0.6250rem 1.2500rem;
+    color: white;
+    font-size: 1.0000rem;
+    cursor: pointer;
+    width: 100%;
+}
+
+.order-button-home:hover {
+    background-color: #e69900;
+}
+
+form input, form textarea {
+    margin-top: 0.6250rem ;
+    padding: 0.5000rem;
+    width: 15.0000rem;
+    border: 0.0625rem solid #ccc;
+}
+
+/* //////////////////////////////////////////////////////////////////////////////////// cardapio ///////////////////////////////////////////////////////////////////////////////*/
+
+/* ///////////////////////////////////////////////////////////////////////////// escolhas a cima da pizza ///////////////////////////////////////////////////////////////////////////////*/
+
+.menu-section {
+    background-image: url('/pizzaria/frontend/img/img-home.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding: 9.3750rem;
+}
+
+.menu-section h1 {
+    font-size: 2.2500rem;
+    color: white;
+    padding: 10px 10px 10px;
+}
+
+.menu-section h3 {
+    color: white;
+}
+
+.menu-section p {
+    font-size: 1.1250rem;
+    color:white;
+    margin-bottom: 1.2500rem;
+}
+
+.menu-container {
+    max-width: 1700px;
+    margin: 50px auto;
+    background-color: rgba(0, 0, 0, 0.75);
+    padding: 30px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.7);
+}
+
+.menu-categories {
+    position: sticky;
+    top: 100px;
+    z-index: 1000;
+    padding: 10px;
+    text-align: center;
+    /* Novo: limitar largura e centralizar */
+    max-width: 800px;
+    margin: 0 auto;
+    width: 100%; /* garante responsividade até o limite de 800px */
+}
+
+.menu-categories button {
+    background-color: white;
+    border: 0.0625rem solid #ddd;
+    padding: 0.6250rem 0.9375rem;
+    margin: 0.3125rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.menu-categories button:hover {
+    background-color: #ffcc50;
+}
+
+/* Botão Adicionar Sabor */
+.admin-button {
+    margin-top: 10px;
+}
+
+.adicionar_pizza_btn {
+    display: inline-block;
+    color: white;
+    padding: 10px 18px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+/* ///////////////////////////////////////////////////////////////////////////////// menu das pizzas ////////////////////////////////////////////////////////////////////////////////////*/
+
+/* Contêiner geral dos cards */
+.pizza-menu, .bebida-menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: clamp(8px, 2vw, 27px); /* mínimo: 8px | preferido: 2vw | máximo: 32px */
+}
+  
+/* Card padrão */
+.pizza-item, .bebida-item {
+    width: 233px;
+    background-color: #121212;
+    padding: 1rem;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+}
+  
+/* Imagem redonda e centralizada */
+.pizza-item img, .bebida-item img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+  
+/* Nome */
+.pizza-item h3, .bebida-item h3 {
+    font-size: 1.25rem;
+    color: white;
+    margin: 0.5rem 0;
+}
+  
+/* Descrição */
+.pizza-item p, .bebida-item p {
+    font-size: 0.9rem;
+    color: white;
+    margin-top: 0.5rem;
+    flex-grow: 1;
+}
+  
+/* Seção dos tamanhos */
+.tamanhos label {
+    margin: 0.75rem 0;
+    color: white;
+}
+  
+/* Botão */
+.pizza-item button, .bebida-item button {
+    margin-top: 1rem;
+    background-color: #ffcc00;
+    color: white;
+    border: none;
+    padding: 0.6rem 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+  
+.pizza-item button:hover, .bebida-item button:hover {
+    background-color: #e6b800;
+}
+
+/*///////////////////////////////////////////////////////////////////////////////////// Linha do cardapio ////////////////////////////////////////////////////////////////////////////////*/
+
+.linha-decorativa {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* Alinha o conteúdo à esquerda */
+    padding: 20px 0;
+}
+
+.linha-decorativa::before {
+    display: none; /* Remove a linha da esquerda */
+}
+
+.linha-decorativa::after {
+    content: "";
+    flex: 1;
+    height: 2px;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin-left: 10px;
+}
+
+.linha-texto {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+    padding: 10px 10px 10px;
+}
+
+/*///////////////////////////////////////////////////////////////////////////////////// Linha do form ////////////////////////////////////////////////////////////////////////////////*/
+
+.linha-decorativa-form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.linha-texto-form{
+    color: #e6b800;
+    padding: 5px 15px;
+    margin: 0 10px;
+    padding: 10px 10px 10px; 
+}
+
+/*///////////////////////////////////////////////////////////////////////////////////// Linha do ADM ////////////////////////////////////////////////////////////////////////////////*/
+
+.linha-decorativa-adm {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+.linha-decorativa-adm::before,
+.linha-decorativa-adm::after {
+    content: "";
+    flex: 1;
+    height: 2px;
+    background-color: #1e1e1e;
+}
+
+.linha-texto-adm {
+    background-color: #1e1e1e;
+    color: white;
+    padding: 5px 15px;
+    margin: 0 10px;
+    padding: 10px 10px 10px;
+    border: 0.0625rem solid #ddd;
+}
+
+/* ////////////////////////////////////////////////////////////////////////// Linha do pizza.adm ////////////////////////////////////////////////////////////////////////////*/
+
+.linha-pizza-adm {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+.linha-pizza-adm::before,
+.linha-pizza-adm::after {
+    content: "";
+    flex: 1;
+    height: 2px;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.linha-texto-pizza-adm {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+    padding: 5px 15px;
+    margin: 0 10px;
+    padding: 10px 10px 10px;
+}
+
+/* ////////////////////////////////////////////////////////////////////////// Mapa para chegar na pizzzaria ////////////////////////////////////////////////////////////////////////////*/
+
+.map-container-2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Altura total da janela */
+    width: 100%;   /* Largura total */    
+    box-sizing: border-box; /* Garante que padding e borda não extrapolem */
+}
+
+
+.map-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 6.2500rem; /* Espaçamento opcional */
+    width: 100%;
+}
+
+/* /////////////////////////////////////////////////////////////////////////////////// suporte ///////////////////////////////////////////////////////////////////////////////////////////*/
+
+.support-container {
+    display: flex;
+    justify-content: center;
+    padding: 11.2500rem 2.5000rem;
+    gap: 2.5000rem;
+}
+
+.support-form {
+    background-image: url('/pizzaria/frontend/img/header-preto.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 1.8750rem;
+    border-radius: 0.6250rem;
+    color: white;
+    box-shadow: 0 0 0.6250rem rgba(0, 0, 0, 0.4);
+    width: 60%;
+}
+
+.support-form h2 {
+    margin-top: 0;
+    font-size: 1.7500rem;
+    color:#e6b800
+}
+
+.support-form label {
+    display: block;
+    margin-top: 0.6250rem;
+    font-weight: bold;
+    color:#e6b800
+}
+
+.support-form input, 
+.support-form select, 
+.support-form textarea {
+    background-color: #333;
+    color: white;
+    border: 0.0625rem solid #555;
+    width: 100%;
+    padding: 0.7500rem;
+    margin-top: 0.3125rem;
+    border: 0.0625rem solid #ccc;
+    box-sizing: border-box;
+}
+
+.support-form input::placeholder, 
+.support-form select::placeholder, 
+.support-form textarea::placeholder {
+    color: #777
+}
+
+.support-form button {
+    margin-top: 1.2500rem;
+    background-color: #ffcc00;
+    color: #fff;
+    border: none;
+    padding: 0.9375rem 1.2500rem;
+    cursor: pointer;
+    font-size: 1.0000rem;
+    border-radius: 0.3125rem;
+}
+
+/* === Contact Info - Modo Escuro === */
+.contact-info {
+    background-image: url('/pizzaria/frontend/img/header-preto.jpg');
+    background-size: cover;
+    background-position: center;
+    width: 30%;
+    padding: 1.8750rem;
+    border-radius: 0.6250rem;
+    color: white;
+    box-shadow: 0 0 0.6250rem rgba(0, 0, 0, 0.4);
+}
+
+.support-form button:hover {
+    background-color: #333;
+    color: white;
+}
+
+.contact-info h2 {
+    font-size: 1.7500rem;
+    color:#e6b800;
+    margin-top: 0;
+}
+
+.contact-info h3 {
+    margin-top: 1.2500rem;
+    color:#e6b800;
+}
+
+.contact-info p {
+    line-height: 1.5;
+    margin-top: 0.6250rem;
+    color: white;
+}
+
+.social-icons a {
+    margin-right: 0.9375rem;
+    text-decoration: none;
+    font-size: 1.2500rem;
+    color: white;
+}
+
+.social-icons a:hover {
+    color:#e6b800;
+}
+
+/* ////////////////////////////////////////////////////// Encapsular o controle de entrega dentro da classe delivery-tracke ////////////////////////////////////////////////////////////*/
+
+.menu-section-pg{
+    padding: 4.6875rem; 
+    min-height: 1000px;
+}
+
+.menu-section-pg h2{
+    margin: 0;
+    font-size: 20px;
+    color: #f39c12;
+}
+
+/* Conteúdo principal */
+#mainContent {
+    flex: 2;
+    background-color: #1e1e1e;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+#meuDiv {
+    margin-top: 15px;
+    background-color: #1e1e1e;
+    padding: 20px;;
+    width: 100%;
+    display: none;
+}
+
+.progress-container {
+    margin: 20px 0;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 18px;
+    background-color: #1e1e1e;
+    border-radius: 9px;
+    overflow: hidden;
+    margin: 20px 0;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.progress {
+    height: 100%;
+    background: linear-gradient(90deg, #4caf50 25%, #81c784 50%, #4caf50 75%);
+    width: 0%;
+    border-radius: 9px;
+    animation: progressMove 1s linear forwards;
+    transition: width 0.5s ease;
+}
+
+.step-entrega {
+    font-size: 18px;
+    margin: 10px 0;
+    font-weight: bold;
+    color:#e6b800;
+}
+
+.delivery-info {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    color:#e6b800;
+}
+
+.no-orders-message {
+    text-align: center;
+    padding: 40px;
+    display: none;
+}
+
+.no-orders-message p {
+    font-size: 18px;
+    color: #666;
+}
+
+/* Sidebar - Histórico */
+#sidebar {
+    margin-top: 50px;
+    flex: 1;
+    background-color: #1e1e1e;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.status-entrega {
+    width: 25%;
+    min-width: 150px;
+}
+
+.entrega-container {
+    color: #fff;
+}
+
+.entrega-container h1,h2 {
+    text-align: center;
+    color: #ffd700;
+    padding: 10px 10px 10px;
+}
+
+.pedido-box-entrega {
+    background-color: #2b2b2b;
+    padding: 20px;
+}
+
+.pedido-box-entrega h3 {
+    margin-bottom: 10px;
+    color: #FFD700;
+}
+
+.pedido-box-entrega .detalhes {
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+}
+
+.pedido-box-entrega .status {
+    color: #4CAF50;
+    font-weight: bold;
+}
+
+.pedido-box-entrega .total {
+    color: #FFD700;
+    font-weight: bold;
+}
+
+.pedido-box-entrega table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.pedido-box-entrega th, .pedido-box-entrega td {
+    padding: 8px;
+    border: 1px solid #444;
+    text-align: left;
+}
+
+.pedido-box-entrega th {
+    background-color: #444;
+    color: #fff;
+}
+
+.linha-decorativa-entrega {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+.linha-decorativa-entrega::before,
+.linha-decorativa-entrega::after {
+    content: "";
+    flex: 1;
+    height: 2px;
+    background-color: #2b2b2b;
+}
+
+
+/* /////////////////////////////////////////////////////////////////// Estilo geral do carrinho dropdown ////////////////////////////////////////////////////////////////////////////////*/
+
+/* Container do carrinho */
+.cart-dropdown {
+    position: relative;
+    margin-right: 10px;
+}
+
+/* Botão do carrinho */
+.cart-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    padding: 5px;
+    min-width: 20px;
+    min-height: 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cart-icon {
+    font-size: 1.4em;
+    color: white;
+}
+
+.cart-badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: #ff9800;
+    color: white;
+    font-size: 0.7em;
+    font-weight: bold;
+    padding: 2px 5px;
+    min-width: 18px;
+    text-align: center;
+    border-radius: 2000rem;
+}
+
+/* Dropdown do carrinho */
+.cart-dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: #111;
+    min-width: 320px;
+    padding: 15px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    z-index: 100;
+    color: white;
+    max-height: 85vh;
+    overflow-y: auto;
+}
+
+.cart-dropdown.open .cart-dropdown-content {
+    display: block;
+}
+
+/* Cabeçalho do carrinho */
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #333;
+}
+
+.cart-title {
+    margin: 0;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.close-cart {
+    background: none;
+    border: none;
+    color: #aaa;
+    font-size: 1.5em;
+    cursor: pointer;
+}
+
+/* Lista de itens */
+.cart-items-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 15px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    max-height: 300px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #888 transparent;
+}
+
+.cart-items-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+.cart-items-list::-webkit-scrollbar-thumb {
+    background-color: #888;
+}
+
+/* Item do carrinho */
+.cart-item {
+    background-color: #1f1f1f;
+    padding: 10px;
+    flex: 1 1 140px;
+    box-shadow: 0 0 5px rgba(255,255,255,0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 0.95rem;
+}
+
+.cart-item-name {
+    margin: 0 0 5px 0;
+    font-weight: 500;
+}
+
+.cart-item-price {
+    margin: 4px 0;
+    font-size: 0.95em;
+    color: #ff9800;
+}
+
+/* Botão de remover */
+.remove-item {
+    background-color: #ff4444;
+    color: white;
+    border: none;
+    padding: 6px 8px;
+    cursor: pointer;
+    font-size: 0.8em;
+    align-self: flex-start;
+    transition: background-color 0.2s;
+}
+
+.remove-item:hover {
+    color: white;
+}
+
+/* Carrinho vazio */
+.cart-empty {
+    text-align: center;
+    padding: 30px 0;
+    color: #888;
+}
+
+.cart-empty i {
+    font-size: 2em;
+    margin-bottom: 10px;
+    display: block;
+}
+
+/* Rodapé do carrinho */
+.cart-summary {
+    text-align: right;
+    margin-bottom: 15px;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.remove-to-cart {
+    padding: 0.6250rem 0.7500rem;
+    background-color: #e50000;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-left: 0.6250rem;
+}
+
+.remove-to-cart:hover {
+    background-color: #e50025;
+}
+
+.cart-items-btn{
+    background-color: #ffcc00;
+    border: none;
+    padding: 0.6250rem 1.2500rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.cart-items p {
+    color: black;
+}
+
+.cart-buttons {
+    display: flex;
+    gap: 10px; /* Espaço entre os botões */
+    margin-top: 10px;
+}
+
+.checkout-btn,
+.apagar-tudo-btn {
+    width: 50%;
+    padding: 12px;
+    font-weight: bold;
+    font-size: 1.05rem;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* Cores específicas */
+.checkout-btn {
+    background-color: #ffc107;
+}
+
+.checkout-btn:hover {
+    background-color: #e0a800;
+}
+
+.apagar-tudo-btn {
+    background-color: #ff2d00;
+}
+
+.apagar-tudo-btn:hover {
+    background-color: #d33816;
+}
+
+
+/* ////////////////////////////////////////////////////////////////////////////////// admin.php //// //////////////////////////////////////////////////////////////////////////////////*/
+
+/* Envolve tudo para centralizar */
+.adm-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(60vh - 5.0000rem); /* desconta a altura do header */
+    width: 100%;
+    padding-top: 5.0000rem; /* se o header for fixo */
+}
+
+/* Caixa do formulário */
+.adm-box {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 1.8750rem;
+    box-shadow: 0 0 1.2500rem rgba(0, 0, 0, 0.8);
+    text-align: center;
+    max-width: 25.0000rem;
+    width: 100%;
+    margin-top: 5.0000rem;
+}
+
+/* Inputs e textarea */
+.input-adm-box,
+.adm-box textarea {
+    display: block;
+    margin: 0.6250rem auto;
+    width: 100%;
+    padding: 0.6250rem;
+    border: none;
+    font-size: 1.0000rem;
+}
+
+/* Estiliza input tipo file */
+.adm-box input[type="file"] {
+    color: white;
+    display: block;
+    margin: 0.6250rem auto;
+    width: 100%;
+    padding: 0.6250rem;
+    border: none;
+    font-size: 1.0000rem;
+}
+
+/* Botões */
+.adm-box button {
+    display: block;
+    margin: 0.9375rem auto 0;
+    padding: 0.6250rem 1.5625rem;
+    background-color: #d35400;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 1.0000rem;
+    transition: background 0.3s;
+}
+
+.adm-box button:hover {
+    background-color: #e67e22;
+}
+
+.adm-box h2 {
+    color: white;
+    margin-bottom: 1.2500rem;
+    font-size: 1.5000rem;
+}
+
+.menu-section-adm {
+    text-align: center;
+    padding: 4.6875rem; 
+}
+
+.pizza-item-adm { 
+    border: 0.0625rem solid #ccc; 
+    padding: 0.6250rem; 
+    margin: 0.6250rem 0; 
+    background: white; 
+    width: 12.5000rem; 
+    text-align: center; 
+}
+
+.pizza-item-adm p{ 
+    color: black;
+}
+
+.pizza-container-adm { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 1.2500rem; 
+    color: black;
+}
+
+.tamanhos{
+    color: black
+}
+
+.editar-bt,.excluir-bt{
+    text-decoration: none;
+    display: block;
+    margin: 0.6250rem auto 0;
+    padding: 0.3125rem 0.3125rem;
+    color: white;
+    cursor: pointer;
+    font-size: 1.0000rem;
+    transition: background 0.3s;
+}
+
+.editar-bt{
+    background-color: rgb(0, 81, 255);
+}
+
+.excluir-bt{
+    background-color: red;
+}
+
+.button-add-pizza {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.7500rem 1.5000rem;
+    margin-left: 0.6250rem;
+    background-color: #f39c12; /* amarelo/laranja vibrante */
+    color: #fff;
+    transition: background 0.3s, transform 0.2s;
+    box-shadow: 0 0.2500rem 0.3750rem rgba(0, 0, 0, 0.2);
+    border: 0.0625rem solid #666;
+    text-decoration: none;
+    font-size: 0.8750rem;
+}
+
+.button-add-pizza:hover {
+    background-color: #e67e22;
+    transform: scale(1.05);
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////// consulta de usuario/ log ////////////////////////////////////////////////////////////////////////////*/
+
+.menu-section-log {
+    padding: 8rem;
+    display: flex;
+}
+
+.menu-section-log h1 {
+    font-size: 2.2500rem;
+    color: white;
+    padding: 10px 10px 10px;
+}
+
+.menu-section-log h3 {
+    color: white;
+}
+
+.menu-section-log p {
+    font-size: 1.1250rem;
+    color:white;
+    margin-bottom: 1.2500rem;
+}
+
+.log-container {
+    max-width: 1700px;
+    margin: 50px auto;
+    background-color: rgba(0, 0, 0, 0.75);
+    padding: 30px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.7);
+}
+
+.busca-container-adm {
+    background-color: #1e1e1e;
+    display: flex;
+    flex-direction: column; /* empilha input, botões e resultado */
+    align-items: center;    /* centraliza horizontalmente */
+    padding: 20px 20px;
+    width: 100%;
+    max-width: 400px;       /* limita largura */
+    margin: 0 auto;
+    border: 1px solid #ccc;
+    border-collapse: collapse; /* só funciona em tabelas */
+}
+
+.form-busca-adm {
+    display: flex;
+    flex-direction: column; /* input em cima, botões embaixo */
+    gap: 8px;
+    width: 100%;
+}
+
+.form-busca-adm input[type="text"] {
+    padding: 6px 10px;
+    font-size: 0.9rem;
+    border: none;
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-collapse: collapse; /* só funciona em tabelas */
+}
+
+/* Container para botões */
+.botao-container {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+}
+
+/* Botões lado a lado com mesma largura */
+.btn-buscar-adm-busq,
+.btn-limpar-adm-busq {
+    color: white;
+    padding: 6px 12px;
+    font-size: 0.85rem;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    flex: 1; /* divide espaço igualmente */
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-collapse: collapse; /* só funciona em tabelas */
+}
+
+.btn-buscar-adm-busq{
+    background-color: #4CAF50
+}
+
+.btn-limpar-adm-busq{
+    background-color: #f44336;
+}
+
+.btn-buscar-adm-busq:hover{
+    background-color: #4CAF30;
+}
+
+.btn-limpar-adm-busq:hover{
+    background-color: #f44300;
+}
+
+.resultado-busca {
+    width: 100%;
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    color: white;
+    text-align: center;
+}
+
+.user-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #1e1e1e;
+    color: white;
+}
+
+.user-table th, .user-table td {
+    border: 0.0625rem solid #ccc;
+    padding: 0.5000rem 0.7500rem;
+    text-align: center;
+}
+
+.admin-badge{
+    background-color: #4CAF50;
+    color: #fff;
+    padding: 0.2500rem 0.3750rem;
+}
+
+.gerente-badge {
+    background-color: purple;
+    color: #fff;
+    padding: 0.2500rem 0.3750rem;
+}
+
+.funcionario-badge {
+    background-color: #ff9900;
+    color: #fff;
+    padding: 0.2500rem 0.3750rem;
+}
+
+.usuario-badge {
+    background-color: #999999;
+    color: #fff;
+    padding: 0.2500rem 0.3750rem;
+}
+
+.btn-editar, .btn-excluir, .btn-historico {
+    padding: 0.2500rem 0.5000rem;
+    text-decoration: none;
+    color: white;
+    font-size: 0.9em;
+    margin: 0 0.1250rem;
+}
+
+.btn-promover {
+    background-color: #28a745;
+    color: white;
+    padding: 5px 8px;
+    margin-left: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-remover {
+    background-color: #dc3545;
+    color: white;
+    padding: 5px 8px;
+    margin-left: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-bloqueado {
+    background-color: #777;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    cursor: not-allowed;
+}
+
+.btn-editar {
+    background-color: #2196F3;
+}
+
+.btn-excluir {
+    background-color: #f44336;
+}
+
+.btn-historico{
+    background-color: #f0c040;
+
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////// historico de pedidos ////////////////////////////////////////////////////////////////////////////*/
+
+.menu-section-historico {
+    padding: 8rem;
+    display: flex;
+}
+
+.menu-section-historico h1 {
+    font-size: 2.2500rem;
+    color: white;
+    padding: 10px 10px 10px;
+}
+
+.menu-section-historico h3 {
+    color: white;
+}
+
+.menu-section-historico p {
+    font-size: 1.1250rem;
+    color:white;
+    margin-bottom: 1.2500rem;
+}
+
+.historico-container {
+    max-width: 1700px;
+    width: 80%;
+    margin: 50px auto;
+    background-color: rgba(0, 0, 0, 0.75);
+    padding: 30px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.7);
+    color: #fff;
+    z-index: 0;
+}
+
+.historico-container h1,h2 {
+    text-align: center;
+    color: #ffd700;
+    padding: 10px 10px 10px;
+}
+
+.pedido-box {
+    background-color: #2b2b2b;
+    padding: 20px;
+    box-shadow: 0 0 5px rgba(255,255,255,0.1);
+    border: 1px solid #ccc;
+    border-collapse: collapse;
+}
+
+.pedido-box h3 {
+    margin-bottom: 10px;
+    color: #FFD700;
+}
+
+.pedido-box .detalhes {
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+}
+
+.pedido-box .status {
+    color: #4CAF50;
+    font-weight: bold;
+}
+
+.pedido-box .total {
+    color: #FFD700;
+    font-weight: bold;
+}
+
+.pedido-box table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.pedido-box th, .pedido-box td {
+    padding: 8px;
+    border: 1px solid #444;
+    text-align: left;
+}
+
+.pedido-box th {
+    background-color: #444;
+    color: #fff;
+}
+
+a.voltar {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #666;
+    color: #fff;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+a.voltar:hover {
+    background-color: #888;
+}
+
+.dashboard-numeros{
+    display:flex; 
+    gap:20px; 
+    flex-wrap:wrap;
+}
+
+.dashboard-graficos{
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 20px; 
+    justify-content: space-between;
+}
+
+.resumo-pedidos {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    background-color: #2c2c2c;
+    padding: 20px;
+    color: #f8f8f8;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+    border: 1px solid #ccc;
+    border-collapse: collapse;
+    flex-wrap: wrap;
+}
+
+.resumo-bloco {
+    flex: 1;
+    min-width: 250px;
+}
+
+.resumo-bloco p {
+    font-size: 1.1rem;
+    color: #FFD700;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.resumo-bloco h3 {
+    font-size: 1.1rem;
+    color: #FFD700;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+}
+
+.resumo-bloco ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.resumo-bloco ul li {
+    font-size: 0.95rem;
+    color: #f0f0f0;
+    padding: 6px 0;
+    padding-left: 25px;
+    position: relative;
+}
+
+.resumo-bloco ul li::before {
+    content: "🍕";
+    position: absolute;
+    left: 0;
+}
+
+.card {
+    background-color: #1e1e1e;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    flex: 1;
+    color: white;
+    min-width: 300px;
+    border: 1px solid #ccc;
+    border-collapse: collapse;
+}
+.card h3 {
+    margin: 0 0 10px;
+    text-align: center;
+    color: white;
+}
+.card p {
+    font-size: 1.5em;
+    color: white;
+    text-align: center;
+}
+
+.dashboard-graficos canvas {
+    max-width: 100%;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    font-size: 1.2em;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+}
+
+.canvas-pizza,.canvas-bebida{
+    height:200px
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////// tela do gerente ///////////////////////////////////////////////////////////////////////////////*/
+
+.menu-section-gerente{
+    padding: 8rem;
+}
+
+.menu-section-gerente h1 {
+    font-size: 2.2500rem;
+    color: white;
+    padding: 10px 10px 10px;
+}
+
+.menu-section-gerente h3 {
+    color: white;
+}
+
+.menu-section-gerente p {
+    font-size: 1.1250rem;
+    color:white;
+    margin-bottom: 1.2500rem;
+}
+
+.gerente-container {
+    max-width: 1500px;
+    margin: 50px auto;
+    background-color: rgba(0, 0, 0, 0.75);
+    padding: 30px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.7);
+}
+
+.busca-container-gerente {
+    background-color: #1e1e1e;
+    display: flex;
+    flex-direction: column; /* empilha input, botões e resultado */
+    align-items: center;    /* centraliza horizontalmente */
+    padding: 20px 20px;
+    width: 100%;
+    max-width: 800px;       /* limita largura */
+    margin: 0 auto;
+    border: 1px solid #ccc;
+    border-collapse: collapse; /* só funciona em tabelas */
+}
+
+.form-busca-gerente {
+    display: flex;
+    flex-direction: column; /* input em cima, botões embaixo */
+    gap: 8px;
+    width: 100%;
+}
+
+.form-busca-gerente input[type="text"] {
+    padding: 6px 10px;
+    font-size: 0.9rem;
+    border: none;
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-collapse: collapse; /* só funciona em tabelas */
+}
+
+/* Container para botões */
+.botao-container-gerente {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+}
+
+/* Botões lado a lado com mesma largura */
+.btn-buscar-gerente-busq,
+.btn-limpar-gerente-busq {
+    color: white;
+    padding: 6px 12px;
+    font-size: 0.85rem;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    flex: 1; /* divide espaço igualmente */
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-collapse: collapse; /* só funciona em tabelas */
+}
+
+.btn-buscar-gerente-busq{
+    background-color: #4CAF50
+}
+
+.btn-limpar-gerente-busq{
+    background-color: #f44336;
+}
+
+.btn-buscar-gerente-busq:hover{
+    background-color: #4CAF30;
+}
+
+.btn-limpar-gerente-busq:hover{
+    background-color: #f44300;
+}
+
+.resultado-busca-gerente {
+    width: 100%;
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    color: white;
+    text-align: center;
+}
+
+
+/* ////////////////////////////////////////////////////////////////////////////////// editar-perfil //////////////////////////////////////////////////////////////////////////////////*/
+
+.menu-section-form-editar_perfil{
+    padding: 7.0000rem;
+}
+
+.input-group-cads {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.centralizado {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.foto-label {
+    font-weight: bold;
+    color: #f0c040;
+    margin-bottom: 8px;
+}
+
+.foto-e-acoes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    max-width: 600px;
+    flex-wrap: wrap;
+}
+
+.foto-preview-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background-color: #333;
+}
+
+.user-photo-preview {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #f0c040;
+}
+
+/* Botão customizado */
+.custom-file-input {
+    padding: 10px 18px;
+    background-color: #444;
+    color: #f0c040;
+    border: 2px solid #f0c040;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.custom-file-input:hover {
+    background-color: #666;
+}
+
+input[type="file"] {
+    display: none;
+}
+
+/* Checkbox customizado */
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 14px;
+    user-select: none;
+    color: #f0c040;
+    font-weight: bold;
+    position: relative;
+    padding-left: 30px;
+}
+
+.checkbox-container input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.checkmark {
+    position: absolute;
+    left: 0;
+    height: 18px;
+    width: 18px;
+    background-color: #444;
+    border: 2px solid #f0c040;
+    border-radius: 4px;
+}
+
+.checkbox-container input:checked ~ .checkmark {
+    background-color: #f0c040;
+}
+
+.checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+
+.checkbox-container input:checked ~ .checkmark:after {
+    display: block;
+}
+
+.checkbox-container .checkmark:after {
+    left: 5px;
+    top: 1px;
+    width: 4px;
+    height: 8px;
+    border: solid #000;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.admin-checkbox {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.admin-checkbox input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 28px;
+    height: 28px;
+    background-color: #ffd700;
+    border: 2px solid white;
+    position: relative;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.admin-checkbox input[type="checkbox"]::after {
+    content: "";
+    position: absolute;
+    width: 6px;
+    height: 12px;
+    border: solid black;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+    top: 4px;
+    left: 9px;
+    opacity: 0;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.admin-checkbox input[type="checkbox"]:checked::after {
+    opacity: 1;
+}
+
+.admin-checkbox span {
+    font-weight: bold;
+    color: #ffd700;
+    font-size: 1rem;
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////// editar-usuario //////////////////////////////////////////////////////////////////////////////////*/
+
+.add-pizza-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin-top: 30px;
+}
+
+.add-pizza-form{
+    background-image: url('/pizzaria/frontend/img/header-preto.jpg');
+    background-color: rgba(0, 0, 0, 0.85);
+    background-size: cover;
+    background-position: center;
+    padding: 2.5000rem;
+    width: 53.1250rem;
+    max-width: 95%;
+    box-shadow: 0 0 1.2500rem rgba(0, 0, 0, 0.5);
+    color: white;
+}
+
+.add-pizza-form h2 {
+    color: #ffcc00;
+    margin-bottom: 1.5625rem;
+}
+
+.add-pizza-form label {
+    display: block;
+    margin-top: 0.6250rem;
+    font-weight: bold;
+    color:#e6b800
+}
+
+.add-pizza-form input, 
+.add-pizza-form select, 
+.add-pizza-form textarea {
+    width: 100%;
+    padding: 0.7500rem;
+    margin-top: 0.3125rem;
+    box-sizing: border-box;
+    color: white;
+    background-color: #333;
+    border: 0.0625rem solid #555;
+}
+
+.add-pizza-form input::placeholder,  
+.add-pizza-form textarea::placeholder {
+    color: #777;
+}
+
+.add-pizza-form select{
+    width: 100%;
+    padding: 0.7500rem;
+    margin-top: 0.3125rem;
+    box-sizing: border-box;
+    color: #777;
+    background-color: #333;
+    border: 0.0625rem solid #555;
+}
+
+.add-pizza-form p{
+    color: white;
+}
+
+.foto-e-acoes span {
+    background-color: #ffcc00;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    color: #333;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100px;
+}
+
+.file-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.file-label input[type="file"] {
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #fff;
+    cursor: pointer;
+    width: 180px;
+}
+
+.file-label span {
+    background-color: #ffcc00;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    color: #333;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 200px;
+}
+
+.btn-add-form{
+    margin-top: 1.2500rem;
+    background-color: #ffcc00;
+    color: #fff;
+    border: none;
+    padding: 0.9375rem 1.2500rem;
+    cursor: pointer;
+    font-size: 1.0000rem;
+    width: 100%;
+}
+
+.btn-add-form:hover{
+    background-color: #333;
+    color: white;
+}
+
+.btn {
+    background-color: #ffcc00;
+    border: none;
+    padding: 0.7500rem;
+    color: white;
+    font-size: 1.0000rem;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 0.6250rem;
+}
+
+.btn:hover {
+    background-color: #e6b800;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 0.9375rem;
+    color: #ffcc00;
+    text-decoration: none;
+    font-size: 0.8750rem;
+    font-weight: bold;
+    background-color: #1e1e1e;
+    padding: 0.5000rem 0.7500rem;
+}
+
+.back-btn:hover {
+    text-decoration: underline;
+}
+
+/* /////////////////////////////////////////////////////////////////////////// menu-section-form ///////////////////////////////////////////////////////////////////////////////////////*/
+
+.menu-section-form {
+    padding: 3.0000rem;
+}
+
+/* ///////////////////////////////////////////////////////////////////////////IMG DA FOTO FORM ///////////////////////////////////////////////////////////////////////////////////////*/
+
+.image-preview-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.preview-wrapper {
+    margin-top: 10px;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid #ccc;
+    background-color: #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.preview-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.preview-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.btn-preview {
+    padding: 6px 12px;
+    background-color: #ffa500;
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.btn-preview:hover {
+    background-color: #ff8800;
+}
+
+.btn-remover {
+    background-color: #c0392b;
+}
+
+.btn-remover:hover {
+    background-color: #e74c3c;
+}
+
+/* ///////////////////////////////////////////////////////////////////////////formulario cadastro///////////////////////////////////////////////////////////////////////////////////////*/
+
+.form-container-rg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.form-box-rg {
+    background-image: url('/pizzaria/frontend/img/header-preto.jpg');
+    background-color: rgba(0, 0, 0, 0.85);
+    background-size: cover;
+    background-position: center;
+    padding: 2.5000rem;
+    width: 40.0000rem;
+    max-width: 95%;
+    box-shadow: 0 0 1.2500rem rgba(0, 0, 0, 0.5);
+    color: white;
+    text-align: center;
+    margin-top: 150px;
+    margin-bottom: 15px;
+}
+
+.form-box-rg h2 {
+    color: #ffcc00;
+    margin-bottom: 1.5625rem;
+}
+
+.form-box-rg p {
+    margin-bottom: 1.5625rem;
+}
+
+/* Grade de inputs */
+.form-grid-rg {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2500rem;
+}
+
+.form-box-rg p a {
+    color: #ffcc00;
+    text-decoration: none;
+}
+
+.input-group-rg label {
+    display: block;
+    margin-top: 0.6250rem;
+    font-weight: bold;
+    color:#e6b800;
+}
+
+.input-group-rg input[type="text"],
+.input-group-rg input[type="email"],
+.input-group-rg input[type="password"]{
+    width: 100%;
+    padding: 0.7500rem;
+    margin-top: 0.3125rem;
+    box-sizing: border-box;
+    color: white;
+    background-color: #333;
+    border: 0.0625rem solid #555;
+}
+
+.input-group-rg input::placeholder{
+    color: #777
+}
+
+/* Inputs que ocupam linha completa */
+.full-width {
+    grid-column: span 2;
+}
+
+/* Botões */
+.btn-container-rg {
+    grid-column: span 2;
+    display: flex;
+    justify-content: space-between;
+    gap: 0.6250rem;
+    margin-top: 1.2500rem;
+}
+
+.btn-rg {
+    flex: 1;
+    padding: 0.7500rem;
+    background-color: #ffc107;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-rg:hover {
+    background-color: #e0a800;
+}
+
+.senha-wrapper-rg {
+    position: relative;
+}
+
+.senha-wrapper-rg input {
+    width: 100%;
+    padding-right: 2.5000rem;
+}
+
+.toggle-senha-rg {
+    position: absolute;
+    right: 0.6250rem;
+    top: 60%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1250rem;
+    padding: 0;
+}
+
+/* /////////////////////////////////////////////////////////////////////////Formulários de Login///////////////////////////////////////////////////////////////////////////////////////*/
+
+.form-container-lg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.form-box-lg {
+    background-image: url('/pizzaria/frontend/img/header-preto.jpg');
+    background-color: rgba(0, 0, 0, 0.85);
+    background-size: cover;
+    background-position: center;
+    padding: 2.5000rem;
+    width: 20.0000rem;
+    max-width: 95%;
+    box-shadow: 0 0 1.2500rem rgba(0, 0, 0, 0.5);
+    color: white;
+    text-align: center;
+}
+
+.form-box-lg h2 {
+    color: #ffcc00;
+    margin-bottom: 1.5625rem;
+}
+
+.form-box-lg p {
+    margin-bottom: 1.5625rem;
+}
+
+.input-group-lg {
+    margin-bottom: 1.1250rem;
+    text-align: left;
+}
+
+.input-group-lg label {
+    display: block;
+    margin-top: 0.6250rem;
+    font-weight: bold;
+    color:#e6b800;
+}
+
+.input-group-lg input[type="text"],
+.input-group-lg input[type="email"],
+.input-group-lg input[type="password"]{
+    width: 100%;
+    padding: 0.7500rem;
+    margin-top: 0.3125rem;
+    box-sizing: border-box;
+    color: white;
+    background-color: #333;
+    border: 0.0625rem solid #555;
+}
+
+.input-group-lg input::placeholder{
+    color: #777
+}
+
+/* Botões */
+.btn-container-lg {
+    grid-column: span 2;
+    display: flex;
+    justify-content: space-between;
+    gap: 0.6250rem;
+    margin-top: 1.2500rem;
+}
+
+.btn-lg {
+    flex: 1;
+    padding: 0.7500rem;
+    background-color: #ffc107;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-lg:hover {
+    background-color: #e0a800;
+}
+
+.form-box-lg p {
+    margin-top: 0.6250rem;
+    color: white;
+    font-size: 0.8750rem;
+}
+
+.form-box-lg p a {
+    color: #ffcc00;
+    text-decoration: none;
+}
+
+.form-box-lg p a:hover {
+    text-decoration: underline;
+}
+
+.senha-wrapper {
+    position: relative;
+}
+
+.senha-wrapper input {
+    padding-right: 2.5000rem; /* espaço pro botão */
+}
+
+/* /////////////////////////////////////////////////////////////////////////dropdow usuario///////////////////////////////////////////////////////////////////////////////////////*/
+
+.dropdown-content-usr {
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: black;
+    min-width: 13.7500rem;
+    box-shadow: 0 0.5000rem 1.0000rem rgba(0,0,0,0.3);
+    z-index: 999;
+    padding: 0.6250rem;
+    color: white;
+}
+.dropdown-content-usr a {
+    color: white;
+    padding: 0.6250rem;
+    text-decoration: none;
+    display: block;
+}
+.dropdown-content-usr a:hover {
+    background-color: #333;
+}
+.dropdown-content-usr .user-info {
+    border-bottom: 0.0625rem solid #444;
+    margin-bottom: 0.6250rem;
+    padding-bottom: 0.5000rem;
+}
+
+.user-dropdown-btn {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    padding: 0;
+}
+
+.user-dropdown-btn:hover {
+    opacity: 0.8;
+}
+
+/* Classe ativadora do dropdown */
+.dropdown-content-usr.show-dropdown {
+    display: block;
+}
+
+.user-photo {
+    width: 50px;  /* ou o tamanho desejado */
+    height: 50px;
+    object-fit: cover;
+    display: block;  /* Certifique-se que não está display: none */
+}
+
+.admin_master-user {
+    background-color: #4CAF50;
+    color: #fff;
+    padding: 0.15rem 0.15rem;
+    font-size: 12px;
+}
+
+.gerente-user {
+    background-color: purple;
+    color: #fff;
+    padding: 0.15rem 0.15rem;
+    font-size: 12px;
+}
+
+.funcionario-user {
+    background-color: #ff9900;
+    color: #fff;
+    padding: 0.15rem 0.15rem;
+    font-size: 12px;
+}
+
+
+/* ////////////////////////////////////////////////////////////////////////pizza_adm//////////////////////////////////////////////////////////////////////////////////*/
+
+.menu-section-pizza-adm {
+    background-attachment: fixed;
+    padding: 9.3750rem;
+}
+
+.menu-section h1 {
+    font-size: 2.2500rem;
+    color: white;
+    padding: 10px 10px 10px;
+}
+
+.menu-section h3 {
+    color: white;
+}
+
+.menu-section p {
+    font-size: 1.1250rem;
+    color:white;
+    margin-bottom: 1.2500rem;
+}
+
+.adicionar_pizza_btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.7500rem 1.5000rem;
+    margin-left: 0.6250rem;
+    background-color: #f39c12; /* amarelo/laranja vibrante */
+    color: #fff;
+    transition: background 0.3s, transform 0.2s;
+    box-shadow: 0 0.2500rem 0.3750rem rgba(0, 0, 0, 0.2);
+    border: 0.0625rem solid #666;
+    text-decoration: none;
+    font-size: 0.8750rem;
+}
+
+.adicionar_pizza_btn i {
+    margin-right: 0.3750rem;
+}
+
+.adicionar_pizza_btn:hover {
+    background-color: #e67e22;
+    transform: scale(1.05);
+}
+
+/* ///////////////////////////////////////////////////////////////////////formulario de ediçao//////////////////////////////////////////////////////////////////////////////////*/
+
+.form-editar-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: white;
+    padding: 2.5000rem 0;
+}
+
+.form-editar-box {
+    background-image: url('/pizzaria/frontend/img/header-preto.jpg');
+    background-color: rgba(0, 0, 0, 0.85);
+    padding: 2.5000rem;
+    box-shadow: 0 0 1.2500rem rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    gap: 1.2500rem;
+    width: 100%;
+    max-width: 37.5000rem;
+    color: white;
+}
+
+.form-editar-box h2 {
+    text-align: center;
+    color: white;
+    margin-bottom: 1.2500rem;
+}
+
+.form-editar-group {
+    display: flex;
+    flex-direction: column;
+    font-size: 1.0000rem;
+    gap: 0.3125rem;
+}
+
+.form-editar-group input[type="text"],
+.form-editar-group input[type="number"],
+.form-editar-group input[type="file"],
+.form-editar-group textarea {
+    height: 2.1875rem;
+    border: 0.1250rem solid #000;
+    padding: 0.3125rem;
+    font-size: 1.0000rem;
+    width: 100%;
+    background-color: #fff;
+    color: #000;
+}
+
+.form-editar-group textarea {
+    height: 3.7500rem;
+    resize: vertical;
+}
+
+.botao-salvar {
+    background-color: #e74c3c;
+    color: white;
+    padding: 0.7500rem;
+    font-size: 1.0000rem;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.botao-salvar:hover {
+    background-color: #c0392b;
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////// ver senha //////////////////////////////////////////////////////////////////////////////////*/
+
+.senha-container {
+    position: relative;
+    width: 100%;
+}
+
+.senha-container input {
+    width: 100%;
+    padding-right: 2.5000rem; /* espaço para o botão */
+    box-sizing: border-box;
+}
+
+.toggle-senha-lg, .toggle-senha-rg, .toggle-senha-pf,.toggle-senha-pf-a {
+    position: absolute;
+    right: 0.6250rem;
+    top: 49%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+    color: #666;
+    z-index: 2;
+    padding: 0;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////// pizza & bebida //////////////////////////////////////////////////////////////////////////////////*/
+
+.adm-box select {
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    border: none;
+    font-size: 1rem;
+    background-color: white;
+    color: #000;
+    box-sizing: border-box;
+    appearance: none; /* Remove o estilo padrão */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url('data:image/svg+xml;utf8,<svg fill="black" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+    background-size: 1rem;
+    cursor: pointer;
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////// pagamento //////////////////////////////////////////////////////////////////////////////////*/
+
+.menu-section-pg{
+    padding: 8rem;
+}
+
+.checkout-container {
+    max-width: 1200px;
+    margin: 50px auto;
+    background-color: #2b2b2b;
+    padding: 30px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.7);
+}
+
+.checkout-steps {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.step {
+    flex: 1;
+    padding: 10px 20px;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    margin: 0 5px;
+    transition: all 0.3s ease;
+}
+
+.step.active {
+    background-color: #e74c3c;
+    color: #fff;
+    font-weight: bold;
+}
+
+.payment-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    color: #fff;
+}
+
+.order-summary,
+.payment-form-container {
+    flex: 1 1 45%;
+    background-color: #1e1e1e;
+    padding: 20px;
+}
+
+.order-summary h2,
+.payment-form-container h1 {
+    color: #f39c12;
+    margin-bottom: 20px;
+}
+
+.order-items {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+.order-items li {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #444;
+    padding: 10px 0;
+}
+
+.total-line {
+    display: flex;
+    justify-content: space-between;
+    margin: 8px 0;
+}
+
+.grand-total span:last-child {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #27ae60;
+}
+
+.delivery-info h3 {
+    margin-top: 20px;
+    color: #f39c12;
+}
+
+.btn-edit {
+    background-color: #3498db;
+    color: #fff;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.form-section {
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background-color: #2c2c2c;
+    color: #fff;
+}
+
+.payment-methods {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.payment-option {
+    background-color: #2a2a2a;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.payment-option input {
+    margin-right: 10px;
+}
+
+.card-icons i {
+    margin-right: 5px;
+    font-size: 1.2rem;
+}
+
+.form-row {
+    display: flex;
+    gap: 10px;
+}
+
+.half-width {
+    flex: 1;
+}
+
+#card-installments {
+    background-color: #2c2c2c;
+    color: #fff;
+}
+
+.pix-instructions,
+.money-instructions {
+    background-color: #333;
+    padding: 15px;
+    font-size: 0.9rem;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.btn-back,
+.btn-pay {
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-back {
+    background-color: #777;
+    color: #fff;
+}
+
+.btn-pay {
+    background-color: #27ae60;
+    color: #fff;
+}
+
+.payment-security {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.85rem;
+    color: #fff;
+}
+
+.security-badges img {
+    height: 30px;
+    margin: 5px;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #1a1a1a;
+    padding: 40px;
+    text-align: center;
+    max-width: 500px;
+    width: 90%;
+    color: #fff;
+}
+
+.success-icon i {
+    color: #2ecc71;
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.modal-actions button {
+    background-color: #e67e22;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.spinner {
+    border: 6px solid #444;
+    border-top: 6px solid #f39c12;
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 20px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .payment-grid {
+        flex-direction: column;
+    }
+}
+
+/* /////////////////////////////////////////////////////////////////////////////////////// 2FA ////////////////////////////////////////////////////////////////////////////*/
+
+.form-container-2FA {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.form-box-2FA {
+    background-image: url('/pizzaria/frontend/img/header-preto.jpg');
+    background-color: rgba(0, 0, 0, 0.85);
+    background-size: cover;
+    background-position: center;
+    padding: 2.5000rem;
+    box-shadow: 0 0 1.2500rem rgba(0, 0, 0, 0.5);
+    width: 20.0000rem;
+    text-align: center;
+}
+
+.form-box-2FA h2 {
+    color: #ffcc00;
+    margin-bottom: 1.5625rem;
+}
+
+.input-group-2FA {
+    margin-bottom: 1.1250rem;
+    text-align: left;
+}
+
+.input-group-2FA label {
+    color: #ffffff;
+    font-size: 0.9375rem;
+    font-weight: 500;
+}
+
+.btn-2FA {
+    background-color: #ffcc00;
+    border: none;
+    padding: 0.7500rem;
+    color: white;
+    font-size: 1.0000rem;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 0.6250rem;
+}
+
+.btn-2FA:hover {
+    background-color: #e6b800;
+}
+
+.back-btn-2FA {
+    display: inline-block;
+    margin-top: 0.9375rem;
+    color: #ffcc00;
+    text-decoration: none;
+    font-size: 0.8750rem;
+    font-weight: bold;
+}
+
+.back-btn-2FA:hover {
+    text-decoration: underline;
+}
+
+.btn-2FA:hover {
+    background-color: #e6b800;
+}
+
+/* /////////////////////////////////////////////////////////////////////////////////////// Paginaçao ////////////////////////////////////////////////////////////////////////////*/
+
+.paginacao {
+    margin: 10px 0;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+        
+.paginacao-navegacao {
+    margin: 10px 0;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.paginacao-navegacao a{
+    background-color: white;
+}
+        
+.pagina-link {
+    padding: 5px 10px;
+    border: 1px solid #ddd;
+    text-decoration: none;
+    color: #333;
+    transition: all 0.3s ease;
+    background-color: white;
+}
+        
+.pagina-link:hover {
+    background-color: #f0f0f0;
+    transform: translateY(-2px);
+}
+        
+.pagina-link.ativo {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+    font-weight: bold;
+}
+     
+.paginacao-container {
+    text-align: center;
+}
+        
+.paginacao-info {
+    font-size: 0.9em;
+    color:white;
+}
+        
+@media (max-width: 600px) {
+    .paginacao, .paginacao-navegacao {
+        gap: 3px;
+    }
+            
+    .pagina-link {
+        padding: 3px 6px;
+        font-size: 0.9em;
+    }
+}

@@ -1,0 +1,58 @@
+
+/* Dark mode overrides */
+body {
+    background-color: white;
+    color: black;
+}
+
+header {
+    background-color: #121212;
+    color: white;
+}
+
+footer {
+    background-color: #121212;
+    color: white;
+}
+
+/* Light mode overrides */
+body.light-mode {
+    background-color: #222;
+    color: white;
+}
+
+header.light-mode {
+    background-color: white;
+    color: black;
+}
+
+body.light-mode .footer {
+    background-color: white;
+    color: black;
+}
+
+/* =================================================================================================================================== */
+  
+/* Botão DarkMode light */
+
+body.light-mode #darkModeToggle {
+    background: #ffffffaa;
+    color: black;
+}
+  
+/* /* Botão Acessibilidade light */
+
+body.light-mode #accessibility-controls {
+    background-color: #f2f2f2;
+}
+  
+body.light-mode #accessibility-controls button {
+    background-color: #ddd;
+    color: #000;
+}
+  
+body.light-mode #accessibility-controls button:hover {
+    background-color: #ffcc00;
+    color: black;
+}
+  
